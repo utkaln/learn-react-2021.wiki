@@ -92,6 +92,8 @@ Welcome to the learn-react-2021 wiki!
   * Mob X: lightweight, observable state (less code)
 * Styling: off the shelf is good enough
 
+#### CSS
+- Though CSS can be used directly as html element such as <h1> etc. it is better to define and use `className` specific to the element
 
 ### Components
 Fundamental units of react. Each component is responsible for an element in DOM.
