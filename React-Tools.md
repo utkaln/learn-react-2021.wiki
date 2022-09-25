@@ -98,3 +98,58 @@ function MemberList() {
 }
 
 ```
+
+## Spread Operator
+- Another alternate way to decompose the object that is to be sent as parameters into a JS function is using spread (...) operator. This automatically deconstructs the object to individual variables. Example:
+```jsx
+function MemberList() {
+  return (
+    <section className='memberlist'>
+      {
+        memberData.map(member => {
+          return <Member key={member.memId} {...member}/>
+        })
+      }
+    </section>
+  );
+}
+
+const Member = (props) => {
+  // deconstruct the props into smaller variables
+  const {memName, memImageSrc, lastActive} = props;
+  return <article className='member'>
+    <h2>
+    {memName}
+    </h2>
+    <section><img src= {memImageSrc} alt=''/></section>
+    <section><h4><section>Last Active on: {lastActive}</section></h4></section>
+  </article>
+};
+```
+
+## React Events
+- Various events that can be attached to different page items 
+- Detailed Info [Synthetic Events](https://reactjs.org/docs/events.html)
+- Interesting to remember is not to invoke the function call, rather just bind using arrow function when invoking a function from an event in the page. Example:
+**Correct Implementation** : This will invoke clickHander function only when button is clicked
+```jsx
+<button type='button' onClick={()=> clickHandler(lastActive)}>Active On</button>
+```
+
+**Incorrect Implementation** : This will invoke clickHander function on page load
+```jsx
+<button type='button' onClick={clickHandler(lastActive)}>Active On</button>
+```
+
+- Additionally all the events and the event that triggered can be captured in the following way:
+  - Invoke the method without any param
+  ```jsx
+  <button type='button' onClick={clickHandler}>Active On</button>
+  ```
+  - Capture the event from event handler `e`
+  ```jsx
+  function clickHandler (e) {
+   console.log('Event Details: ', e ); 
+   console.log('***** Event target : ', e.target);
+  };
+  ```
