@@ -57,3 +57,20 @@ const Member = (props) => {
   </article>
 };
 ```
+
+## Iterate over a list using Map
+- Commonly used approach to render list of objects is by using JavaScript Maps
+```jsx
+function MemberList() {
+  return (
+    <section className='memberlist'>
+      {
+        memberData.map(member => {
+          return <Member memData={member}/>
+        })
+      }
+    </section>
+  );
+}
+
+```
