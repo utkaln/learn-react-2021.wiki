@@ -74,3 +74,27 @@ function MemberList() {
 }
 
 ```
+
+- It is important that when iterating over a list a unique key is sent into each item so that react component can keep track of individual items. Usually this unique id is fetched from DB and is used in the following way.
+
+```jsx
+{
+    memId: 6,
+    memName: 'Utkal Nayak, Sparks, Maryland',
+    lastActive: 'October, 2022',
+    memImageSrc: 'https://cdn5-ss3.sharpschool.com/UserFiles/Servers/Server_3705853/Templates/logo-hereford-ms.png'
+}
+
+function MemberList() {
+  return (
+    <section className='memberlist'>
+      {
+        memberData.map(member => {
+          return <Member key={member.memId} memData={member}/>
+        })
+      }
+    </section>
+  );
+}
+
+```
