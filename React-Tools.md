@@ -16,3 +16,44 @@ root.render(
   </React.StrictMode>
 );
 ```
+
+## Deconstruct Props
+
+```jsx
+const Member = (props) => {
+  // deconstruct the props into smaller variables
+  const {memName, memImageSrc, lastActive} = props.memData;
+  return <article className='member'>
+    <h2>
+    {memName}
+    </h2>
+    <section><img src= {memImageSrc} alt=''/></section>
+    <section><h4><section>Last Active on: {lastActive}</section></h4></section>
+  </article>
+};
+```
+
+## Children props
+- Children props is additional way to inject additional info to the prop object through the body 
+- Instead of self closing the function body, add text inside the body such as `<Member> Text </Member>`
+
+```jsx
+<Member memData={memberData[1]}>
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Tempora qui vitae magnam aperiam unde animi harum laboriosam atque? Possimus, eius.
+</Member>
+```
+- Inside the function access this text using keyword `children` as a input param
+```jsx
+const Member = (props) => {
+  // deconstruct the props into smaller variables
+  const {memName, memImageSrc, lastActive} = props.memData;
+  return <article className='member'>
+    <h2>
+    {memName}
+    </h2>
+    <h4>{props.children}</h4>
+    <section><img src= {memImageSrc} alt=''/></section>
+    <section><h4><section>Last Active on: {lastActive}</section></h4></section>
+  </article>
+};
+```
