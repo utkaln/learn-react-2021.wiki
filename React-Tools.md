@@ -216,3 +216,20 @@ const UseStateCounter = () => {
   );
 };
 ```
+
+## Async Counter with useState
+- In the previous problem, it works only synchronously. Hence if multiple events arrive at one time, only the original value gets updated. Such as multiple clicks arriving at once. 
+- Using Async approach this can be solved in the following way
+- This is generally a good approach to think in terms of dealing with variable using functions
+- The value 2000 is to induce an delay of 2 second to make the delay obvious
+
+```jsx
+const increaseCounter = () => {
+    setTimeout(() => {
+      setCounterValue((prevState) => {
+        return prevState + 1;
+      });
+    }, 2000);
+};
+```
+
