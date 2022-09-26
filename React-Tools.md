@@ -153,3 +153,38 @@ const Member = (props) => {
    console.log('***** Event target : ', e.target);
   };
   ```
+----------------------------
+# Advanced Topics - Hooks
+- Hooks start with keyword *use*. For example *useState* 
+- All function names must start with upper case to be used as hooks
+- Hook reference must be inside the function
+- Hook can not be called conditionally
+
+## Persistence using useState
+- Though `props` helps propagate the variable into react component, the value does not persist any modification. Hence state is useful, this is achieved by using `useState`. It is referred to in the import statement such as `import {useState} from 'react'` or directly invoke as : `React.useState()`
+- useState always returns an array with first item as `default value` and the second one returned is the `function handler`
+```jsx
+const [text, setText] = useState('Sample Text');
+```
+- FUll example:
+```jsx
+const UseStateExample = () => {
+  const [text, setText] = useState('Sample Text');
+  
+  const handleClick = () => {
+    if(text === 'Updated Text') {
+      setText('Original Text');
+    } else {
+      setText('Updated Text');
+    }
+    
+  };
+
+  return (
+    <React.Fragment>
+    <h2>{text}</h2>
+    <button className='btn' onClick={handleClick}> Change Title </button>
+    </React.Fragment>
+  );
+};
+```
