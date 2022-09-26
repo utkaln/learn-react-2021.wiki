@@ -194,3 +194,25 @@ const UseStateExample = () => {
 ```jsx
 setMember({ ...memberObj, memName: "New Name" });
 ```
+
+## Example of a Simple Counter using useState
+```jsx
+const UseStateCounter = () => {
+  const [counterValue, setCounterValue] = useState(0);
+  return (
+    <>
+      <h2>Counter</h2>
+      <h1>{counterValue}</h1>
+      <button className="btn" onClick={() => setCounterValue(counterValue - 1)}>
+        Down
+      </button>
+      <button className="btn" onClick={() => setCounterValue(0)}>
+        Reset
+      </button>
+      <button className="btn" onClick={() => setCounterValue(counterValue + 1)}>
+        Up
+      </button>
+    </>
+  );
+};
+```
