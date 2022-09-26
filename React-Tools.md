@@ -188,3 +188,9 @@ const UseStateExample = () => {
   );
 };
 ```
+
+## How to update partial object value in useState
+- To update few elements of an object, use the following syntax to update object without having to copy to a new object
+```jsx
+setMember({ ...memberObj, memName: "New Name" });
+```
