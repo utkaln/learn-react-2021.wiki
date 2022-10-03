@@ -233,3 +233,30 @@ const increaseCounter = () => {
 };
 ```
 
+## useEffects - Always invoked with every render
+- This can be used to compute something with every render
+- Remember that no hooks can be placed inside condition, hence ideal way to address this issue is to place conditional statements inside block of `useState` or `useEffect`
+- Basic Usage:
+```jsx
+useEffect(() => {
+  if (counterValue > 0) {
+    document.title = `New Messages (${counterValue})`;
+  }
+});
+```
+## useEffects - With Dependency
+- **Type 1**: `useEffect` method can accept a second parameter to indicate dependency
+- With no dependency provided it runs with every render
+- **Type 2** **Important**: Sending an **empty** array [] will let the method `useEffect` be invoked only once with initial render
+- **Type 3** : By providing any element name in the dependency list will make it run only when the value of that element changes. Example use:
+
+```jsx
+useEffect(() => {
+  if (counterValue > 0) {
+    document.title = `New Messages (${counterValue})`;
+  }
+},[counterValue]);
+```
+
+
+ 
