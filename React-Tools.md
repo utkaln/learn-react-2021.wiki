@@ -258,5 +258,22 @@ useEffect(() => {
 },[counterValue]);
 ```
 
+## useEffects - Remember to Cleanup
+- It is a good habit to clean up in case any new listener or effect is added using `useEffect`. This will reduce resource usage
+- This can be done by using the return clause of `useEffect` method to return a function. Any function described in the return statement is executed at the end of `useEffect` method invocation
+
+```jsx
+useEffect(() => {
+  if (counterValue > 0) {
+    document.title = `New Messages (${counterValue})`;
+  }
+  return (() => {
+    // do something after completing useEffect
+  });
+});
+```
+
+
+
 
  
