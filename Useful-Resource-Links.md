@@ -1,0 +1,1 @@
+- [Free API for Fetching Data](https://github.com/public-apis/public-apis)
