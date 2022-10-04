@@ -1,3 +1,6 @@
+## Useful Data Links
+[[Useful-Resource-Links]]
+
 ## Nested Components
 - It is a good idea to breakdown the complex structure to independent variables and use them as components to render HTML. Example below
 ```jsx
