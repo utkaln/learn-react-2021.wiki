@@ -1,7 +1,8 @@
 Welcome to the learn-react-2021 wiki!
 
 # learn-react-2021
-# learn-react
+
+[Shortcut to Tools Page](React-Tools)
 
 ### React Community
 * Reactiflux - [reactiflux](https://www.reactiflux.com), [github](https://github.com/reactiflux/reactiflux.com)
