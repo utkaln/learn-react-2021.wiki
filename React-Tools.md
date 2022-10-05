@@ -276,9 +276,15 @@ useEffect(() => {
 });
 ```
 
-## useEffect - Conditional
+## useEffect, useState - Conditional
 [Conditional useEffect Example](https://github.com/utkaln/learn-react-2021/blob/main/hello-world-utkal/src/useEffectConditional.js)
 
+## useState with Operators
+- Conditional operations can be done effectively using short circuit concepts of JS
+- Use OR operator `||` where if the first statement is false then second one executes
+- Use AND operator `&&` where both statements need to be present
+- Remember an empty string variable returns value as false, or as in react world it is called falsy
+- Use Ternary operator in the following way: `{checkVarValue ? 'Value if True' : 'Value if False'}`
 
 
 
