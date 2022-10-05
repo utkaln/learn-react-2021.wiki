@@ -276,6 +276,9 @@ useEffect(() => {
 });
 ```
 
+## useEffect - Conditional
+[Conditional useEffect Example](https://github.com/utkaln/learn-react-2021/blob/main/hello-world-utkal/src/useEffectConditional.js)
+
 
 
 
