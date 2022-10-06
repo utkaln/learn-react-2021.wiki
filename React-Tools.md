@@ -286,6 +286,34 @@ useEffect(() => {
 - Remember an empty string variable returns value as false, or as in react world it is called falsy
 - Use Ternary operator in the following way: `{checkVarValue ? 'Value if True' : 'Value if False'}`
 
+-------------------
 
+## Forms
+- Forms are similar to that of html forms that accept input control and submits the page
+- To stop from default submission use `event.preventDefault()` inside the `handleSubmit` function
+- Form can be submitted using either `onSubmit` on `<form>` element OR it can be handled by `onClick` function of the button
+- Example of how a typical form control looks like:
+```jsx
+ return (
+    <>
+      <article>
+        <form className="form" onSubmit={handleSubmit}>
+          <div className="form-control">
+            <label htmlFor="loginTxt"> Log In: </label>
+            <input type="text" id="loginTxt" name="loginTxt" />
+          </div>
+          <div className="form-control">
+            <label htmlFor="email">Email: </label>
+            <input type="email" id="email" name="email" />
+          </div>
+          <div>
+            <button type="submit">Login</button>
+          </div>
+        </form>
+      </article>
+    </>
+  );
+```
+- Fully developed form example [here](#)
 
  
