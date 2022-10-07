@@ -316,4 +316,19 @@ useEffect(() => {
 ```
 - Fully developed form example [here](https://github.com/utkaln/learn-react-2021/blob/main/hello-world-utkal/src/FormsBasics.js)
 
- 
+- The above example can be further optimized by dynamically setting the input fields and its values to `useState` and `useEffect` by using Dynamic property of ES6. Example:
+```jsx
+const handleUserInput = (event) => {
+  const inputName = event.target.name;
+  const inputVal = event.target.value;
+  setUser({ ...user, [inputName]: inputVal });
+};
+
+const handleSubmit = (event) => {
+  event.preventDefault();
+  if (user.loginTxt && user.email && user.location) {
+    setUsers([...users, user]);
+    setUser({ loginTxt: "", email: "", location: "" });
+  }
+};
+```
