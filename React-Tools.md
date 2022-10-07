@@ -332,3 +332,4 @@ const handleSubmit = (event) => {
   }
 };
 ```
+- Full example of multiple input field values [code](https://github.com/utkaln/learn-react-2021/blob/main/hello-world-utkal/src/FormsMultiInput.js) 
