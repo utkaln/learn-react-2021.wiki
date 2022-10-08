@@ -333,3 +333,6 @@ const handleSubmit = (event) => {
 };
 ```
 - Full example of multiple input field values [code](https://github.com/utkaln/learn-react-2021/blob/main/hello-world-utkal/src/FormsMultiInput.js) 
+
+## useRef - For managing values in DOM object
+- `useState` returns 2 properties or an array. One is the value or state and the other is the function to update the state. In contrast, `useRef` returns only one value which is the actual data stored. When the reference value is changed, it is updated without the need to refresh or re-render (source - dev.to)
