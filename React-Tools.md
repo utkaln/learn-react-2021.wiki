@@ -336,3 +336,8 @@ const handleSubmit = (event) => {
 
 ## useRef - For managing values in DOM object
 - `useState` returns 2 properties or an array. One is the value or state and the other is the function to update the state. In contrast, `useRef` returns only one value which is the actual data stored. When the reference value is changed, it is updated without the need to refresh or re-render (source - dev.to)
+- Consider this as an alternative to useState 
+
+## useReducer - for complicated useState cases and more
+- `useReducer` returns an array that holds the current state value and a dispatch function to which you can pass an action and later invoke it. While this is similar to the pattern Redux uses, there are a few differences. For example, the useReducer function is tightly coupled to a specific reducer.
+- This is helpful when there are lot more variables and complex interactions are required to be persisted
