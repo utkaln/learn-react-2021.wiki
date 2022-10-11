@@ -341,7 +341,7 @@ const handleSubmit = (event) => {
 ## useReducer - for complicated useState cases and more
 - `useReducer` returns an array that holds the current state value and a dispatch function to which you can pass an action and later invoke it. While this is similar to the pattern Redux uses, there are a few differences. For example, the useReducer function is tightly coupled to a specific reducer.
 - This is helpful when there are lot more variables and complex interactions are required to be persisted
-- Further to move the reducer specific conditional handling, it is a good idea to have a separate file from the App. [Example Here](https://github.com/utkaln/learn-react-2021/blob/main/hello-world-utkal/src/reducer.js). This can be invoked from the App as shown below:
+- Further to move the reducer specific conditional handling, it is a good idea to have a separate file from the App. [Example Here](https://github.com/utkaln/learn-react-2021/blob/main/hello-world-utkal/src/reducer.js). This can be invoked from the App by referring to `dispatch` method of the reducer, as shown below:
 ```jsx
 const [state, dispatch] = useReducer(reducer, defaultState);
 // function to handle submission of form
