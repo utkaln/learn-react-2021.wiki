@@ -360,3 +360,31 @@ const handleSubmit = (event) => {
   }
 };
 ```
+
+## useContext
+- useContext allows to persist a value at global level of the page. This eradicates the need for sending values down the hierarchy of objects or elements as parameters
+- useContext achieves this by having two attributes, provider and consumer. The provider is defined as a wrapper around the root element, thus encapsulating the whole page and a value is set there globally
+- wherever the value is needed, the consumer attribute provides the value. Example below:
+```jsx
+const ExampleContext = React.createContext();
+...
+return (
+  <ExampleContext.Provider value={{ removeUser }}>
+    <h2>Use Context Starts here !</h2>
+    <ShowUserList users={users} />
+  </ExampleContext.Provider>
+);
+...
+const ShowMemberDetails = ({ user }) => {
+  const { memId, memName } = user;
+  const { removeUser } = useContext(ExampleContext);
+  return (
+    <div className="item">
+      <p>{memName}</p>
+      <button onClick={() => removeUser(memId)}>Remove</button>
+    </div>
+  );
+};
+
+```
+
