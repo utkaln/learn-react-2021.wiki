@@ -388,3 +388,6 @@ const ShowMemberDetails = ({ user }) => {
 
 ```
 
+## Custom Hooks - Allows reusability
+- Using custom hooks, modules can be made to be exported for reuse
+
