@@ -388,6 +388,13 @@ const ShowMemberDetails = ({ user }) => {
 
 ```
 
-## Custom Hooks - Allows reusability
+## Custom Hooks 
+- Allows reusability
 - Using custom hooks, modules can be made to be exported for reuse
+- Custom Hook must follow the naming convention of starting with word `use`. Example `useDate`, `useData`, `useProduct` etc.
+
+
+## PropType 
+- check on prop value existence and type before using
+
 
